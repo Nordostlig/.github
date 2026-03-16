@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="https://nordostlig.studio/assets/avatar.png" width="96" alt="Nordøstlig Studio" />
+<img src="https://nordostlig.studio/img/nordostlig-avatar.png" width="96" alt="Nordøstlig Studio" />
 
 # NORDØSTLIG STUDIO
 
