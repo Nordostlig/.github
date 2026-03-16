@@ -15,7 +15,7 @@
 
 ---
 
-Independent mobile studio building simple, useful apps for Android.  
+Independent mobile studio building simple, useful apps.  
 Clean interfaces. Clear purpose. One thing done well.
 
 ---
